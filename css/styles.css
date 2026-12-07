@@ -6,6 +6,7 @@ body {
   justify-content: center;
   font-family: Arial, sans-serif;
   background: #f4f6f8;
+  color: #0000FF;
 }
 main { text-align: center; padding: 48px; background: #ffffff; border-radius: 12px; }
 h1 { color: #1f2933; font-size: 48px; }
